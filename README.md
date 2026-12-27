@@ -5,7 +5,7 @@ The author has completed all challenges, including the bonus objectives, and wro
 
 AI tools have been instrumental in solving a number of challenges. Generally they were used to write code, make sense of output, for decompilation and for research. While the author is familiar with commonly used programming languages, it is at times much more efficient to use AI if the domain knowledge required is lacking. Also, AI generated code is not always perfect and we do always need to review before use. Compared to previous years, we felt that the completion of certain challenges took a much shorter time due to increased AI use. In our writeup, AI tools will be credited where their contribution had played a significant part in solving the challenge. 
 
-On the other hand, words (and typos) in this report are entirely the author's own because he still believes in the process of handcrafting written words and would like to play an active part in it. AI generated text is not the author's own voice.
+On the other hand, words (and typos) in this report are entirely the author's own because he still believes in the process of handcrafting written words and would like to play an active part in it.
 
 Beyond the challenges that award points, we have also included writeups for an Easter egg (see below) and the [two bonus challenges](Bonus.md). 
 
