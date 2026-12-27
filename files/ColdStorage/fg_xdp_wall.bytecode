@@ -1,0 +1,99 @@
+int fg_xdp_wall(struct xdp_md * ctx):
+; int fg_xdp_wall(struct xdp_md *ctx)
+   0: (bf) r8 = r1
+; void *data_end = (void *)(long)ctx->data_end;
+   1: (79) r7 = *(u64 *)(r8 +8)
+; void *data = (void *)(long)ctx->data;
+   2: (79) r1 = *(u64 *)(r8 +0)
+   3: (b7) r2 = 0
+; unsigned char suffix[5] = {};
+   4: (73) *(u8 *)(r10 -12) = r2
+   5: (63) *(u32 *)(r10 -16) = r2
+; __u64 len = data_end - data;
+   6: (1f) r7 -= r1
+   7: (b7) r6 = 2
+   8: (b7) r1 = 4
+; if (len < 4)
+   9: (2d) if r1 > r7 goto pc+67
+; if (bpf_xdp_load_bytes(ctx, (__u32)(len - 4), suffix, 4) == 0
+  10: (bf) r2 = r7
+  11: (07) r2 += -4
+  12: (bf) r3 = r10
+  13: (07) r3 += -16
+; if (bpf_xdp_load_bytes(ctx, (__u32)(len - 4), suffix, 4) == 0
+  14: (bf) r1 = r8
+  15: (b7) r4 = 4
+  16: (85) call bpf_xdp_load_bytes#8160368
+; && suffix[0] == 'F'
+  17: (55) if r0 != 0x0 goto pc+23
+  18: (71) r1 = *(u8 *)(r10 -16)
+  19: (55) if r1 != 0x46 goto pc+21
+  20: (71) r1 = *(u8 *)(r10 -15)
+  21: (55) if r1 != 0x52 goto pc+19
+  22: (71) r1 = *(u8 *)(r10 -14)
+  23: (55) if r1 != 0x4f goto pc+17
+  24: (71) r1 = *(u8 *)(r10 -13)
+  25: (55) if r1 != 0x53 goto pc+15
+  26: (b7) r6 = 0
+  27: (63) *(u32 *)(r10 -8) = r6
+  28: (bf) r2 = r10
+; 
+  29: (07) r2 += -8
+; __u64 *value = bpf_map_lookup_elem(&fg_status, &key);
+  30: (18) r1 = map[id:51]
+  32: (07) r1 += 264
+  33: (61) r0 = *(u32 *)(r2 +0)
+  34: (35) if r0 >= 0x8 goto pc+3
+  35: (67) r0 <<= 3
+  36: (0f) r0 += r1
+  37: (05) goto pc+1
+  38: (b7) r0 = 0
+; if (value)
+  39: (15) if r0 == 0x0 goto pc+37
+  40: (05) goto pc+34
+  41: (b7) r1 = 5
+; && bpf_xdp_load_bytes(ctx, (__u32)(len - 5), suffix, 5) == 0
+  42: (2d) if r1 > r7 goto pc+34
+; && bpf_xdp_load_bytes(ctx, (__u32)(len - 5), suffix, 5) == 0
+  43: (07) r7 += -5
+  44: (bf) r3 = r10
+  45: (07) r3 += -16
+; && bpf_xdp_load_bytes(ctx, (__u32)(len - 5), suffix, 5) == 0
+  46: (bf) r1 = r8
+  47: (bf) r2 = r7
+  48: (b7) r4 = 5
+  49: (85) call bpf_xdp_load_bytes#8160368
+; && suffix[0] == 'F'
+  50: (55) if r0 != 0x0 goto pc+26
+  51: (71) r1 = *(u8 *)(r10 -16)
+  52: (55) if r1 != 0x46 goto pc+24
+  53: (71) r1 = *(u8 *)(r10 -15)
+  54: (55) if r1 != 0x52 goto pc+22
+  55: (71) r1 = *(u8 *)(r10 -14)
+  56: (55) if r1 != 0x4f goto pc+20
+  57: (71) r1 = *(u8 *)(r10 -13)
+  58: (55) if r1 != 0x53 goto pc+18
+  59: (71) r1 = *(u8 *)(r10 -12)
+  60: (55) if r1 != 0x54 goto pc+16
+  61: (b7) r6 = 1
+  62: (63) *(u32 *)(r10 -4) = r6
+  63: (bf) r2 = r10
+; 
+  64: (07) r2 += -4
+; __u64 *value = bpf_map_lookup_elem(&fg_status, &key);
+  65: (18) r1 = map[id:51]
+  67: (07) r1 += 264
+  68: (61) r0 = *(u32 *)(r2 +0)
+  69: (35) if r0 >= 0x8 goto pc+3
+  70: (67) r0 <<= 3
+  71: (0f) r0 += r1
+  72: (05) goto pc+1
+  73: (b7) r0 = 0
+; if (value)
+  74: (15) if r0 == 0x0 goto pc+2
+  75: (b7) r1 = 1
+; __sync_fetch_and_add(value, 1);
+  76: (db) lock *(u64 *)(r0 +0) += r1
+; }
+  77: (bf) r0 = r6
+  78: (95) exit
