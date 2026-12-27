@@ -118,48 +118,60 @@ Luckily, the application leaks the answer beforehand! It makes a request to the 
 
 **Over-Permissive IAM Role Found** 
 *A security audit reveals a service account with admin-level permissions. It was created during initial setup and never scoped down. Multiple services use it.* 
+
 A: Scope It Down (handle internally) 
 
 **Managed Database Maintenance**
 *Your managed database service announces a mandatory maintenance window for a critical security patch. It will cause 15 minutes of downtime.* 
+
 A: CSP Handles It (pass to CSP) 
 
 **Employee Laptop Compromised** 
 *An employee's laptop is infected with an infostealer that harvests browser sessions and cached SaaS credentials. The attacker uses the stolen sessions to access your cloud environment.* 
+
 A: Contain and Respond (handle internally)
 
 **API Keys Committed to Git** 
 *A developer accidentally pushed API keys and database credentials to a public GitHub repository. The commit was up for 4 hours before detection.* 
+
 A: Rotate All Credentials (handle internally) 
 
 **SaaS Security Settings Reverted** 
 *After a SaaS platform update, several of your custom security policies — IP allowlisting, session timeouts, and sharing restrictions — were reset to less secure defaults.* 
+
 A: Re-apply settings (handle internally) 
 
 **Surprise Compliance Audit** 
 *Regulators announce an unscheduled audit of your cloud operations. They want to see access logs, encryption configurations, and incident response documentation.* 
+
 A: Prepare Documentation (handle internally) 
 
 **Former Employee Still Has Access** 
 *An internal audit reveals that 12 former employees still have active accounts in your SaaS applications, including two with admin privileges who left 6 months ago.* 
+
 A: Revoke and Audit (handle internally) 
 
 **Data Center Physical Breach Attempt** 
 *News reports indicate an attempted physical break-in at one of your cloud provider's data centers. No systems were compromised, but it raises questions.* 
+
 A: CSP Handles Physical (pass to CSP) 
 
 **Insecure Third-Party Integration** 
 *A third-party marketplace plugin you installed in your SaaS platform is found to have a backdoor. It has read access to all your tenant data through the API permissions you granted.* 
+
 A: Revoke and Audit (handle internally)
 
 **MFA Not Enforced on Admin Accounts** 
 *A phishing attack compromises an admin account that had MFA disabled. The attacker exports your entire customer database before being detected.* 
+
 A: Enforce MFA (handle internally) 
 
 **DDoS Attack Incoming** 
 *Your application is experiencing a volumetric DDoS attack. Traffic has spiked 50x and legitimate users can't reach your service.* 
+
 A: CSP Mitigates DDoS (pass to CSP) 
 
 **CPU Vulnerability (Spectre Variant)** 
 *A new Spectre-class CPU vulnerability is announced. Cloud providers are releasing microcode updates, but some require instance reboots.* 
+
 A: CSP Handles Hardware (pass to CSP)
