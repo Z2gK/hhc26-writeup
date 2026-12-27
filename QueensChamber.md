@@ -1,6 +1,7 @@
 # Queen's Chamber / Surveillance Room
 ## The Eighth Glyph
 *Difficulty: 1 snowflake*
+
 Having collected the seven translations of the glyphs, we approach Angel Candysalt in the Queen's Chamber to interpret the final glyph.
 
 ![Eighth Glyph](files/QueensChamber/speakincantation.png)

@@ -1,7 +1,6 @@
 # Antechamber / Vestibule
 ## SQL Injection
-*Difficulty: 1 snowflake*
-*Vulnerabilities covered: SQL injection*
+*Difficulty: 1 snowflake* | *Vulnerabilities covered: SQL injection*
 
 One of the hints for this challenge provides us with a [list of elf names](files/Antechamber/elf-names.txt). Usually this means we need to find valid usernames from the list. Indeed we can do that by following the "Sign up here" link on the main page of this challenge.
 
@@ -46,8 +45,7 @@ With this challenge completed, Sparkle Redberry offered the translation for **In
 > **When the watch opens, its controller sees the world's hidden secrets.**
 
 ## Coldtrail
-*Difficulty: 2 snowflakes*
-*Topics covered: digital forensics, incident response*
+*Difficulty: 2 snowflakes* | *Topics covered: digital forensics, incident response*
 
 This two-part challenge is based around a SOC dashboard at North Pole. In the first part, as an onboarding exercise for the SOC Analyst, he gets to investigate a false positive incident and answer various questions relating to this incident. Completing this objective unlocks a second one where the analyst has to investigate and establish various key facts of an actual incident.
 

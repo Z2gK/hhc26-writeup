@@ -1,7 +1,6 @@
 # Pyramid
 ## Santa's Game of Ice
-*Difficulty: 3 snowflakes*
-*Vulnerability covered: Business logic flaw*
+*Difficulty: 3 snowflakes* | *Vulnerability covered: Business logic flaw*
 ### Game Description
 This challenge is a repackaged variation of [John Conway's Game of Life](https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life). The square grid is known as an Ice Field in this challenge. Cells are in one of two states: either alive or dead. In this challenge, alive and dead cells are defined as squares with and without ice blocks respectively. The rules are the same. Configurations change over generations. In the standard well-known version, any alive cell with fewer than 2 or more than 3 neighbours survive in the next generation. Otherwise, it dies. Any dead cell with exactly 3 neighbours becomes alive in the next generation, otherwise it stays dead. This rule is known as the B3/S23 rulestring. There is a nice simulator [here](https://playgameoflife.com/). In the rest of this write-up we shall adopt the usual terms in which Conway's Game of Life is typically described and explained in the literature.
 

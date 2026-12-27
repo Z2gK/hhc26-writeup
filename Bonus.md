@@ -58,6 +58,7 @@ They correspond to successful attempts at code execution as a result of the Neme
 
 Q1 **Who took it?** 
 *Which IP address walked out with the coupon archive? Several visitors poked at the server that day. Only one left with the goods.*
+
 A: 203\[.\]0\[.\]113\[.\]77
 
 See Q3.
@@ -65,6 +66,7 @@ See Q3.
 
 Q2 **How did they get in?**
 *Which CVE did the intruder exploit? Nothing in the evidence spells it out, but the exploit signs its own work. Decode, then research.*
+
 A: CVE-2026-142748
 
 This is the CVE number for NemesIIS.
@@ -72,6 +74,7 @@ This is the CVE number for NemesIIS.
 
 Q3 **What did they read?**
 *Which directory did the injected code read its loot from? Decode the request that delivered the archive, then follow what its code does to the path.*
+
 A: C:\ProgramData\TwIISt\
 
 The reverse proxy log entry at 12/Dec/2026:03:41:55 +0000 from 203\[.\]0\[.\]113\[.\]77 contains this line of VB.NET code:
@@ -87,6 +90,7 @@ This code writes the content of all files in the C:\ProgramData\TwIISt directory
 
 Q4 **What did it leave behind?**
 *IIS compiled the intruder's code into an assembly on disk. What is the file name of the one built from the request that delivered the archive? Line that request up with the host evidence. Mind the clocks.*
+
 A: App_Web_fch36zk3.dll
 
 We need to correlate 3 pieces of evidences. From Q3 and the reverse proxy log, we know that the query that delivered the coupon codes happened at 03:41:55 UTC on 12 Dec 2026. 
@@ -98,6 +102,7 @@ Finally if we look at the ASP.NET directory listing of temporary files `aspnet-t
 
 Q5 **What would have stopped it?**
 *Which attribute is missing from the site's `<httpRuntime>` element that would have blocked this attack, even without the patch? One attribute name. The analyst's notes and the site config are the place to start.*
+
 A: `targetFramework`
 
 As described [here](https://www.elastic.co/security-labs/threat-command/nemesiis-iis2bleed-detection), [here](https://github.com/dinosn/CVE-2026-142748) and in the analyst's case notes, setting the `targetFramework` attribute in the `<httpRuntime>` element to version 4.6.2 or later mitigates the vulnerability by disabling a certain legacy path handling logic.

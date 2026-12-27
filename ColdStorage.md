@@ -1,7 +1,6 @@
 # Cold Storage
 ## FrostLink Sabotage
-Difficult: 5 snowflakes
-*Vulnerabilities and topics covered: Broken authorization, LDAP injection, RAG poisoning, privilege escalation, credential leakage, broken build verification, code review, kernel technology*
+*Difficulty: 5 snowflakes* | *Vulnerabilities and topics covered: Broken authorization, LDAP injection, RAG poisoning, privilege escalation, credential leakage, broken build verification, code review, kernel technology*
 
 Frostlink Sabotage is the final official challenge for HHC 2026. In the Traditional game mode, all other challenges need to be completed before this objective is unlocked. Our mission is to stop Jack Frost from proceeding with his evil plan of launching the spaceship disguised as a pyramid. The process of solving this challenge is rather linear but at times there was a lot of documentation and reading to get through before the next objective became clear. Anyway, that is par for the course in real life security assessments too. We begin our journey at the landing page.
 

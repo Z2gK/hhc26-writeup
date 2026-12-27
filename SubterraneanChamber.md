@@ -1,7 +1,6 @@
 # Subterranean Chamber / Satellite Assembly
 ## 3D Jigsaw Puzzle
-*Difficulty: 2 snowflakes*
-*Vulnerabilities covered: Insufficient client data validation, signing key exposure*
+*Difficulty: 2 snowflakes* | *Vulnerabilities covered: Insufficient client data validation, signing key exposure*
 
 This challenge is based on a game where displaced blocks need to be positioned into their correct positions in 3D space. Different levels of difficulties (2 to 9) are available depending on the heights of the block structures in the final positions. To win, the player needs to complete the task within the time limit, ranging from 25s for level 2 to 23m 45s for level 9.
 
@@ -158,8 +157,7 @@ We also collected the translation for **Inscription 3**:
 >**The artifact reveals the sealed gaze.**
 
 ## 3D Printer
-*Difficulty: 4 snowflakes*
-*Vulnerabilities and topics covered: Lack of firmware protection, broken API authorization, credential leakage, keylogging, USB traffic sniffing*
+*Difficulty: 4 snowflakes* | *Vulnerabilities and topics covered: Lack of firmware protection, broken API authorization, credential leakage, keylogging, USB traffic sniffing*
 
 The 3D printers in the HomeForge printing farm will not stop printing and its emergency stop button is locked behind MFA, which nobody knows how to get past. Piney Sappington informs us that there might be an additional printer besides the five that he knows of, and it is our task to discover it. We need to put a stop to the wayward printers.
 
@@ -314,8 +312,7 @@ From here we obtain the MFA code **7694-3018**. After providing the code, we get
 ![Emergency stop](files/SubterraneanChamber/PrintAdminOperationsStopped.png)
 
 ## Buffer Overflow
-*Difficulty: 4 snowflakes*
-*Vulnerabilities and topics covered: Buffer overflow, exploit development*
+*Difficulty: 4 snowflakes* | *Vulnerabilities and topics covered: Buffer overflow, exploit development*
 
 This 9-step challenge is the sequel to [Reversing Introduction](GrandGallery.md#Reversing%20Introduction) from the Grand Gallery. Here we go through the process of exploiting a buffer overflow vulnerability in the same target binary in order to produce an unexpected behaviour. Once again all the key tools are provided in-browser and there is no need to work outside of it to solve this challenge.
 

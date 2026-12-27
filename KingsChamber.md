@@ -1,7 +1,6 @@
 # King's Chamber / Cockpit
 ## FrostLink Router
-*Difficulty: 4 snowflakes*
-*Vulnerabilities and topics covered: Insufficient firmware protection and integrity verification, key leakage, enabling of root password login*
+*Difficulty: 4 snowflakes* | *Vulnerabilities and topics covered: Insufficient firmware protection and integrity verification, key leakage, enabling of root password login*
 
 This challenge is one of the few that is locked until we have successfully obtained translations of the 7 inscriptions and correctly translated the eighth glyph. The objective is to capture traffic that has been going through the target router, decrypt the traffic and find the flag.
 
@@ -457,8 +456,7 @@ $ cat decrypted.txt
 From the decrypted data we obtain the flag **`frostlink{c0ld_w4r_in_the_c10uds}`**.
 
 ## Race Condition
-*Difficulty: 2 snowflakes*
-*Vulnerabilities covered: Race condition, predictable encryption key*
+*Difficulty: 2 snowflakes* | *Vulnerabilities covered: Race condition, predictable encryption key*
 
 This is a terminal-based challenge. Five encrypted files `file1.enc`,  `file2.enc`,  `file3.enc`,  `file4.enc` and `file5.enc` are found in the home directory together with the decryption tool `decrypt`. Strangely, the binary decrypts only the first four but refuses to open the fifth file `file5.enc`. The objective is to decrypt and find out the content of the fifth file.
 

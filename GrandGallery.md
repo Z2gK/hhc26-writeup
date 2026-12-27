@@ -1,8 +1,7 @@
 # Grand Gallery / Constellation Command
 
 ## Prishing
-*Difficulty: 3 snowflakes*
-*Vulnerabilities and topics covered: Insufficient network segmentation, pivoting, default credentials, social engineering, session hijacking*
+*Difficulty: 3 snowflakes* | *Vulnerabilities and topics covered: Insufficient network segmentation, pivoting, default credentials, social engineering, session hijacking*
 
 One of the hints for this challenge has a reference to the writeup of [a successful printer-delivered phishing attempt during a red assessment](https://kyleparrish.com/posts/prishing-printer-phishing/). This challenge is modeled after the same scenario, in which the red-teamer moves through the internal network, access the printer's management portal, delivers the phishing QR code, obtains the access token and potentially access privileged information. The well-designed dashboard for this challenge presents this in six stages:
 
@@ -255,7 +254,7 @@ Out of the four printers, only 10.10.1.50 is configured with the easily guessed 
 Once the target has been identified, it is time to generate a legitimate looking printout that catches his attention. The phishing link has been provided in the red-teamer's engagement page, and we need to embed it into the QR code, which has been saved to [qr.png](files/GrandGallery/qr.png) after running this Python command here. Note that the value of the `user` parameter needs to be set to the target's username `jfrostington`.
 
 ```
-$ python -c "import qrcode; qrcode.make('http://prishing-g4nqc5lqkiz45.gx.holidayhackchallenge.com:5000/claim?user=jfrostington').save('qr.png')"
+$ python -c "import qrcode; qrcode.make('http://prishing-<id>.gx.holidayhackchallenge.com:5000/claim?user=jfrostington').save('qr.png')"
 ```
 
 Next we use the provided `create_certificate.py` script to generate the PDF of the printout. It is saved to [phish.pdf](files/GrandGallery/phish.pdf).
@@ -327,8 +326,7 @@ $ cat authcode.json |jq 
 We find the flag **`HHC26{pr1nt3r_ph1sh1ng_1s_r3al_thr3at}`** in the [body of the email](files/GrandGallery/authcode.json). This concludes the challenge.
 
 ## Kubernetes Introduction
-*Difficulty: 3 snowflakes*
-*Vulnerabilities covered: Command injection leading to RCE, over-privileged account*
+*Difficulty: 3 snowflakes* | *Vulnerabilities covered: Command injection leading to RCE, over-privileged account*
 
 On the main page of this challenge, we have a drop-down list of 10 satellites to choose from to launch our pings. The result of the action is output to the text box below the drop-down.
 
@@ -575,8 +573,7 @@ There is a base-64 encoded string for the key "`objectset.rio.cattle.io/applied`
 ```
 
 ## Reversing Introduction
-*Difficulty: 2 snowflakes*
-*Vulnerabilities and topics covered: Buffer overflow, reverse engineering, decompilation*
+*Difficulty: 2 snowflakes* | *Vulnerabilities and topics covered: Buffer overflow, reverse engineering, decompilation*
 
 This 9-step challenge is an introduction to binary reverse engineering. The target Linux binary [challenge_binary](files/GrandGallery/challenge_binary) is available for download, but that is not necessary since the tools are all provided in-browser. Sufficient guidance is provided throughout the challenge. Here we present the objective for all 9 steps along with their answers.
 
@@ -641,8 +638,7 @@ We are rewarded with another translation, this time for **Inscription 4**.
 
 
 ## 5n4ck3y
-*Difficulty: 2 snowflakes*
-*Vulnerabilities and topics covered: Prototype pollution, privilege escalation*
+*Difficulty: 2 snowflakes* | *Vulnerabilities and topics covered: Prototype pollution, privilege escalation*
 
 This vend ticket, picked up in the Antechamber (if the author's notes are accurate), is the starting point is for the 5n4ck3y challenge.
 

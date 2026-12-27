@@ -1,8 +1,7 @@
 # Passageway / Corridor
 
 ## CLI Whetstone
-*Difficulty: 1 snowflake*
-*Topic covered: Linux command line tools*
+*Difficulty: 1 snowflake* | *Topic covered: Linux command line tools*
 
 The objective of this challenge is to win at a timed quiz based on the Linux command `find`. Players can practise beforehand in the practice round before attempting the real thing, which covers the same set of questions. A correct answer score 1 point, with speed bonuses for the fastest answers. In order to score points, human players need to answer before the prediction engine does. To win, the player needs to score higher than their opponent and get at least 9 out of 12 questions correct.
 
@@ -10,50 +9,62 @@ Clicking on the "Sharpen" box on the main page brings the player to another page
 
 Q: Locate empty directories that could be cleaned up
 `find . -type d ___`
+
 A: `-empty`
 
 Q: Find all README files regardless of case (readme, README, Readme)
 `find . ___ 'readme*'`
+
 A: `-iname`
 
 Q: Find only directories named 'src' in the project
 `find . -name 'src' -type ___ `
+
 A: `d`
 
 Q: Search for files named exactly 'config.json' in /etc
-`find /etc ___ 'config.json'
+`find /etc ___ 'config.json'`
+
 A: `-name`
 
 Q: List all symbolic links in /usr/bin
 `find /usr/bin -type ___`
+
 A: `l`
 
 Q: Display the filename on stdout after each match (default behavior)
 `find . -name '*.txt' ___`
+
 A: `-print`
 
 Q: Find all zero-length files in the directory
 `find . -type f ___`
+
 A: `-empty`
 
 Q: Output found filenames separated by null characters for xargs -0
 `find . -name '*.tmp' ___`
+
 A: `-print0`
 
 Q: Delete all empty files from the temp directory
 `find /tmp -type f ___ -delete`
+
 A: `-empty`
 
 Q: Locate all Python source files in the current directory tree
 `find . ___ '*.py'`
+
 A: `-name`
 
 Q: Find all regular files (not directories or links) under /var/log
 `find /var/log -type ___`
+
 A: `f`
 
 Q: Show found files in ls -dils format with inode and blocks
 `find /tmp -type f ___`
+
 A: `-ls`
 
 During the practice round, questions repeat if the player had been slow in answering. To access the timed test, just click on the "The Stone's Trial" box on the main page. The set of questions used in the test are the same as in the practice round.
@@ -65,8 +76,7 @@ Once we have completed the challenge, the translation for **Inscription 5** is p
 This page is a good resource for learning about Linux command line tools in a gamified environment. Hopefully it gets preserved somewhere even after this years' HHC goes offline at some point in the future.
 
 ## Holiday Portal
-*Difficulty: 4 snowflakes*
-*Topic covered: Memory exploitation*
+*Difficulty: 4 snowflakes* | *Topic covered: Memory exploitation*
 
 Holiday Portal is based on the first-person puzzle-platform game [Portal](https://en.wikipedia.org/wiki/Portal_(video_game)) first released in 2007. The objective of this challenge is to complete all levels in the game either in two-player or single-player mode. Players can create portal ends using portal guns. This allows them to teleport from one end of the portal to another. They need to solve puzzles and avoid hazards along the way and eventually find their ways to the exit in the game world.
 

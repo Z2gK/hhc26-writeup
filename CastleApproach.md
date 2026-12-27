@@ -1,7 +1,6 @@
 # Castle Approach
 ## DTMF
-*Difficulty: 1 snowflake*
-*Topic covered: Audio analysis*
+*Difficulty: 1 snowflake* | *Topic covered: Audio analysis*
 
 The [audio file](files/CastleApproach/train_station.wav) used in this challenge comes from Shifty McShuffles. The clip is a recording that seems to be taken from a rather noisy train station. Heard starting at around the 1 minute mark is a series of 8 telephone keypad tones. The title of this challenge is an obvious clue. Fortunately, outside of infosec work, the author of this writeup had done some audio processing and was able to extract the required information rather quickly using [Audacity](https://www.audacityteam.org/), the free open-source audio editing application.
 
@@ -18,8 +17,7 @@ Shown here are two obvious peaks. Audacity indicates its estimate of the frequen
 Repeating this analysis for the remaining tones, we recover the code **41662890**, the flag for this challenge.
 
 ## SARIF
-*Difficulty: 1 snowflake*
-*Vulnerabilities covered: Hardcoding of secrets in code, SQL injection, command injection*
+*Difficulty: 1 snowflake* | *Vulnerabilities covered: Hardcoding of secrets in code, SQL injection, command injection*
 
 This is a short challenge that requires the player to fix code-related vulnerabilities and findings. Three vulnerabilities have been found in the script `registry.py` but the North Pole's AI agentic coding tool of choice ClausCode has run out of tokens and we need to propose fixes manually.
 
@@ -40,8 +38,7 @@ The resulting code is shown here.
 Once we are done, we simply click on the Propose Changes button to merge changes into the code. This concludes the challenge.
 
 ## Holiday Hack Hero
-*Difficulty: 2 snowflakes*
-*Vulnerabilities covered: Insufficient client data validation*
+*Difficulty: 2 snowflakes* | *Vulnerabilities covered: Insufficient client data validation*
 
 Holiday Hack Hero is SANS Holiday Hack's browser version of the popular video game [Guitar Hero](https://en.wikipedia.org/wiki/Guitar_Hero), first released in the 2000s. It is a type of rhythm game where the player tries to match notes of songs on a scrolling screen by pressing keys on the controller at the right moments, mimicking the guitar playing. The version here is played on the keyboard using the keys A, S, D, F, G and Space. No thanks to the lack of quick reflexes and coordination, the author failed miserably at the two difficulty levels.
 
@@ -103,8 +100,7 @@ gameState.score=100500
 ![Hero hard cleared](files/CastleApproach/HeroHardCleared.png)
 
 ## The Shared Responsibility Sorting Game 
-*Difficulty: 1 snowflake*
-*Vulnerabilities and topics covered: Information leakage, cloud governance*
+*Difficulty: 1 snowflake* | *Vulnerabilities and topics covered: Information leakage, cloud governance*
 
 This short challenge is a quiz on shared responsibility in the cloud. The customer (us) and the Cloud Service Provider (CSP) have different responsibilities when it comes to cloud operations and governance. There are 3 difficulty levels and the player *probably* (if the author remembers correctly) only has to pass one of them to complete this challenge. Each question presents a scenario and 3 available options: 1) we the customer handles it internally, 2) the CSP does, or 3) hire a contractor. We also have a certain budget and time to market. Each option comes with trade offs with respect to these factors. The player needs to ensure that he stays within budget and not take too much time.
 
