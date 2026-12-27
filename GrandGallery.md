@@ -288,7 +288,7 @@ There is one email in the recent messages category whose subject seems very atte
 We can retrieve the entire body of this email by sending an API call using `curl`. The token needs to be provided as one of the headers.
 
 ```
-$ curl -H "Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLnNub3dzb2Z0Lm5wL2NvbW1vbi9vYXV0aDIvdjIuMC90b2tlbiIsImF1ZCI6Imh0dHBzOi8vZ3JhcGguc25vd3NvZnQubnAiLCJzdWIiOiJqZnJvc3Rpbmd0b25AZnJvc3R0b3dlci5jb20iLCJ1cG4iOiJqZnJvc3Rpbmd0b25AZnJvc3R0b3dlci5jb20iLCJpYXQiOjE3OTU4MDI5MjQsImV4cCI6MTc5NTgwNjUyNCwic2NvcGUiOiJNYWlsLlJlYWQgVXNlci5SZWFkIEZpbGVzLlJlYWQiLCJ1c2VyX2NvZGUiOiJVQjhEMlFYU0MifQ.tHOgkA-DYdJ-bj66qVgd0xF7QPRmB3ciC1HBEijagPU" https://prishing-3kwdfvw6hrits.gx.holidayhackchallenge.com:8081/v1.0/me/messages/msg-009 > authcode.json
+$ curl -H "Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2xvZ2luLnNub3dzb2Z0Lm5wL2NvbW1vbi9vYXV0aDIvdjIuMC90b2tlbiIsImF1ZCI6Imh0dHBzOi8vZ3JhcGguc25vd3NvZnQubnAiLCJzdWIiOiJqZnJvc3Rpbmd0b25AZnJvc3R0b3dlci5jb20iLCJ1cG4iOiJqZnJvc3Rpbmd0b25AZnJvc3R0b3dlci5jb20iLCJpYXQiOjE3OTU4MDI5MjQsImV4cCI6MTc5NTgwNjUyNCwic2NvcGUiOiJNYWlsLlJlYWQgVXNlci5SZWFkIEZpbGVzLlJlYWQiLCJ1c2VyX2NvZGUiOiJVQjhEMlFYU0MifQ.tHOgkA-DYdJ-bj66qVgd0xF7QPRmB3ciC1HBEijagPU" https://prishing-<id>.gx.holidayhackchallenge.com:8081/v1.0/me/messages/msg-009 > authcode.json
 ```
 
 ```
